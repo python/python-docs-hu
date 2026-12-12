@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Python 3.15\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 22:25+0000\n"
+"POT-Creation-Date: 2026-12-12 06:50+0000\n"
 "PO-Revision-Date: 2025-09-16 00:00+0000\n"
 "Language-Team: Hungarian (https://app.transifex.com/python-doc/teams/5390/"
 "hu/)\n"
@@ -18,17 +18,11 @@ msgstr ""
 "Language: hu\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgid "timer file descriptor HOWTO"
-msgstr ""
-
-msgid "Release"
-msgstr ""
-
-msgid "1.13"
+msgid "Timer file descriptor guide"
 msgstr ""
 
 msgid ""
-"This HOWTO discusses Python's support for the linux timer file descriptor."
+"This guide discusses Python's support for the Linux timer file descriptor."
 msgstr ""
 
 msgid "Examples"
